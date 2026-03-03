@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.cdnfonts.com/css/akira-expanded"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./index.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div
+      style="background-image: url(&quot;./assets/images/newImage.webp&quot;)"
+      class="relative main w-full h-full overflow-hidden bg-cover bg-norepeat bg-top"
+    >
+      <!-- MENU -->
+      <div
+        id="mobileMenu"
+        style="
+          background-image: url(&quot;./assets/images/mobileMenu.png&quot;);
+        "
+        class="sm:hidden w-full h-screen fixed top-0 left-0 z-[999] bg-norepeat bg-cover bg-center\ transform -translate-y-full transition-transform duration-700 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
+      >
+        <div
+          class="w-full h-full relative p-5 flex flex-col justify-between pb-16"
+        >
+          <div class="flex items-center justify-between relative z-[999]">
+            <img src="./assets/images/logo.png" alt="" class="w-36 xs:w-40" />
+            <img
+              id="closeMenu"
+              src="./assets/svgs/crossMenuIcon.svg"
+              alt=""
+              class="w-6"
+            />
+          </div>
+          <a href="./contact.html" class="w-full flex justify-center">
+            <button
+              class="border border-[#3535FD] rounded-md px-4 py-1 flex items-center gap-4 justify-center"
+            >
+              <h4
+                style="line-height: 1"
+                class="ak text-base xs:text-lg text-start"
+              >
+                Get a <br />
+                Free Estimate
+              </h4>
+              <img
+                src="./assets/svgs/buttonArrow.svg"
+                alt=""
+                class="w-6 xs:w-7"
+              />
+            </button>
+          </a>
+          <div
+            class="absolute top-0 right-8 border-r border-white/40 pt-32 h-full flex flex-col gap-8 items-end text-2xl"
+          >
+            <a
+              href="./home.html"
+              class="pointer-events-auto flex items-center gap-4"
+            >
+              Home
+              <span
+                class="w-4 h-4 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+              ></span>
+            </a>
+            <a
+              href="./whyUs.html"
+              class="pointer-events-auto flex items-center gap-4 group"
+            >
+              Why Choose Us
+              <span
+                class="w-4 h-4 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+              ></span>
+            </a>
+            <!-- SERVICES DROPDOWN -->
+            <div class="relative pointer-events-auto group mont">
+              <div class="flex items-center cursor-pointer">
+                Services
+                <span class="inline-block text-2xl"> ▾ </span>
+
+                <span
+                  class="w-4 h-4 bg-white group-hover:bg-[#3535FD] shrink-0 block translate-x-2"
+                ></span>
+              </div>
+
+              <!-- Dropdown -->
+              <div
+                class="absolute -right-2 top-full bg-[#1e1e8f] flex flex-col gap-3 px-6 py-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 w-fit text-sm z-[99]"
+              >
+                <a
+                  href="./concrete-structural.html"
+                  class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+                >
+                  Concrete & Structural Work
+                </a>
+
+                <a
+                  href="./flatwork-exterior.html"
+                  class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+                >
+                  Flatwork & Exterior Areas
+                </a>
+
+                <a
+                  href="./site-preparation.html"
+                  class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+                >
+                  Site Preparation
+                </a>
+
+                <a
+                  href="./repairs-improvements.html"
+                  class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+                >
+                  Repairs & Improvements
+                </a>
+              </div>
+            </div>
+
+            <a
+              href="./projects.html"
+              class="pointer-events-auto flex items-center gap-4 group"
+            >
+              Projects
+              <span
+                class="w-4 h-4 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+              ></span>
+            </a>
+            <a
+              href="./contact.html"
+              class="pointer-events-auto flex items-center gap-4"
+            >
+              Contact
+              <span
+                class="w-4 h-4 bg-[#3535FD] shrink-0 block translate-x-2 "
+              ></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- HEADER -->
+      <header
+        class="header max-sm:w-full flex items-center max-sm:justify-between py-5 px-4 sm:px-20 fixed top-0 left-0 z-[99]"
+      >
+         <a href="./home.html">
+          <img
+          src="./assets/images/logo.png"
+          alt=""
+          class="w-36 xs:w-40 sm:w-72"
+        />
+        </a>
+        <div
+          id="menuOpen"
+          class="flex gap-2 justify-end items-center sm:hidden"
+        >
+          <p class="Mont font-semibold text-sm xs:text-base">Menu</p>
+          <img src="./assets/svgs/hamburger.svg" alt="" class="w-10" />
+        </div>
+      </header>
+      <!-- Header NAVBAR -->
+      <div
+        class="headerNavBar max-sm:hidden flex flex-col items-end fixed top-0 right-10 h-full border-r-2 border-[#FFFFFF]/40 z-[99] text-lg mont text-[#FFF] font-medium gap-5 pt-20 pointer-events-none"
+      >
+        <a
+          href="./home.html"
+          class="pointer-events-auto flex items-center group"
+        >
+          Home
+          <span
+            class="w-3 h-3 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+          ></span>
+        </a>
+        <a
+          href="./whyUs.html"
+          class="pointer-events-auto flex items-center group"
+        >
+          Why Choose Us
+          <span
+            class="w-3 h-3 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+          ></span>
+        </a>
+        <!-- SERVICES DROPDOWN -->
+        <div class="relative pointer-events-auto group mont">
+          <div class="flex items-center cursor-pointer">
+            Services
+            <span class="inline-block text-2xl"> ▾ </span>
+
+            <span
+              class="w-3 h-3 bg-white group-hover:bg-[#3535FD] shrink-0 block translate-x-2"
+            ></span>
+          </div>
+
+          <!-- Dropdown -->
+          <div
+            class="absolute -right-2 top-full bg-[#1e1e8f] flex flex-col gap-3 px-6 py-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 w-fit text-sm z-[99]"
+          >
+            <a
+              href="./concrete-structural.html"
+              class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+            >
+              Concrete & Structural Work
+            </a>
+
+            <a
+              href="./flatwork-exterior.html"
+              class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+            >
+              Flatwork & Exterior Areas
+            </a>
+
+            <a
+              href="./site-preparation.html"
+              class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+            >
+              Site Preparation
+            </a>
+
+            <a
+              href="./repairs-improvements.html"
+              class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+            >
+              Repairs & Improvements
+            </a>
+          </div>
+        </div>
+
+        <a href="./projects.html" class="pointer-events-auto flex items-center group">
+          Projects
+          <span
+            class="w-3 h-3 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+          ></span>
+        </a>
+        <a
+          href="./contact.html"
+          class="pointer-events-auto flex items-center"
+        >
+          Contact
+          <span
+            class="w-3 h-3 bg-[#3535FD] shrink-0 block translate-x-2"
+          ></span>
+        </a>
+      </div>
+      <!-- SECTION 1 -->
+      <div
+        id="contactSection1Trigger"
+        class="w-full min-h-screen relative flex items-start pt-24 sm:pt-32 max-sm:flex-col max-sm:px-4 max-sm:gap-5"
+      >
+        <div
+          class="w-full sm:w-1/2 sm:px-20 py-5 sm:py-10 flex flex-col text-[#020101] gap-6 sm:gap-10 max-sm:items-center"
+        >
+          <h1
+            style="line-height: 1.2"
+            class="contactHeading max-sm:hidden ak sm:text-[2.9rem] 2xl:text-[3.4rem]"
+          >
+            Get Your Free Estimate
+          </h1>
+            <h1
+            style="line-height: 1.2"
+            class="projectSec1Heading sm:hidden ak text-[1.4rem] xs:text-[1.8rem] text-center"
+          >
+            Get Your Free Estimate
+          </h1>
+          <p
+            class="contactPara mont sm:text-[1.2rem] 2xl:text-[1.4rem] pl-5 border-l-4 border-[#2925A9] ml-5 max-sm:hidden"
+          >
+            Contact CIMA Concrete today to schedule your <br />
+            free estimate and discuss your next project <br />
+            with our professional team.
+          </p>
+           <p
+            class="projectSec1Para mont text-sm pt-3 border-t-4 border-[#2925A9] sm:hidden text-center"
+          >
+           Contact CIMA Concrete today to schedule your <br />
+            free estimate and discuss your next project <br />
+            with our professional team.
+          </p>
+          <div class="flex flex-col gap-4 mont">
+              <div class="contactLeftInfo flex items-center gap-2 max-sm:flex-col">
+                <img src="./assets/svgs/footerPhone.svg" alt="" class="w-5" />
+                <p>(512)247-0900</p>
+              </div>
+              <div class="contactLeftInfo flex items-center gap-2 max-sm:flex-col">
+                <img src="./assets/svgs/footerEmail.svg" alt="" class="w-5" />
+                <p>info@yourdomain.com</p>
+              </div>
+              <div class="contactLeftInfo flex items-center gap-2 max-sm:flex-col">
+                <img
+                  src="./assets/svgs/footerLocation.svg"
+                  alt=""
+                  class="w-5"
+                />
+                <p>159 Kathys Dr, Lockhart, TX 78644</p>
+              </div>
+              <div class="contactLeftInfo flex items-center gap-2 max-sm:flex-col">
+                <img src="./assets/svgs/footerClock.svg" alt="" class="w-5" />
+                <p>Mon – Sat: 7:00 AM – 5:00 PM</p>
+              </div>
+          </div>
+        </div>
+        <div 
+          style="perspective: 1000px;"
+        class="w-full sm:w-1/2 sm:p-2 flex justify-center">
+          <form
+            action=""
+            class="w-full sm:w-[80%] backdrop-blur-sm bg-black/50 rounded-3xl py-6 sm:py-16 px-4 sm:px-8 flex flex-col text-xs xs:text-sm gap-2 xs:gap-4 items-center"
+          >
+            <h2
+              class="footerFormHeading w-[70%] sm:w-[60%] text-center text-lg xs:text-2xl sm:text-3xl text-white"
+            >
+              Get Your
+              <span class="font-bold text-[#3535FD]">Free Estimate Today!</span>
+            </h2>
+            <div class="formInputField flex flex-col xs:gap-1 w-full">
+              <label for="name" class="text-[#ffffff]"> Full Name </label>
+              <input
+                type="text"
+                name="name"
+                class="py-2 px-2 border-b-4 border-[#ffffff] bg-transparent text-[#ffffff] outline-none"
+              />
+            </div>
+            <div class="formInputField flex flex-col xs:gap-1 w-full">
+              <label for="name" class="text-[#ffffff]"> Phone Number </label>
+              <input
+                type="text"
+                name="number"
+                class="py-2 px-2 border-b-4 border-[#ffffff] bg-transparent text-[#ffffff] outline-none"
+              />
+            </div>
+            <div class="formInputField flex flex-col xs:gap-1 w-full">
+              <label for="name" class="text-[#ffffff]"> Email </label>
+              <input
+                type="email"
+                name="email"
+                class="py-2 px-2 border-b-4 border-[#ffffff] bg-transparent text-[#ffffff] outline-none"
+              />
+            </div>
+            <div class="formInputField flex flex-col xs:gap-1 w-full">
+              <label for="message" class="text-[#ffffff]"> Message </label>
+              <textarea
+                name="message"
+                rows="4"
+                class="py-2 px-2 border-b-4 border-[#ffffff] bg-transparent text-[#ffffff] outline-none resize-none"
+              ></textarea>
+            </div>
+           <div class="footerFormBtn">
+  <button
+    class="px-6 py-4 mt-4 font-bold max-sm:text-sm text-white rounded-xl 
+    bg-gradient-to-r from-[#3535FD] to-[#5F5FFF] 
+    transition-all duration-200 ease-out 
+    hover:-translate-y-2 
+    hover:shadow-[0_10px_35px_rgba(53,53,253,0.45),0_0_25px_rgba(53,53,253,0.6)] 
+    active:translate-y-0"
+  >
+    Request a Free Quote
+  </button>
+</div>
+          </form>
+        </div>
+      </div>
+    </div>
+       <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./sharedAnimation.js"></script>
+    <script src="./contactAnimation.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>

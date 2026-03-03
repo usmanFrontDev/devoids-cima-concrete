@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.cdnfonts.com/css/akira-expanded"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./index.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div
+      style="background-image: url(&quot;./assets/images/newImage.webp&quot;)"
+      class="relative main w-full h-full overflow-hidden bg-cover bg-norepeat bg-top"
+    >
+      <!-- MENU -->
+      <div
+        id="mobileMenu"
+        style="
+          background-image: url(&quot;./assets/images/mobileMenu.png&quot;);
+        "
+        class="sm:hidden w-full h-screen fixed top-0 left-0 z-[999] bg-norepeat bg-cover bg-center\ transform -translate-y-full transition-transform duration-700 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
+      >
+        <div
+          class="w-full h-full relative p-5 flex flex-col justify-between pb-16"
+        >
+          <div class="flex items-center justify-between relative z-[999]">
+            <img src="./assets/images/logo.png" alt="" class="w-36 xs:w-40" />
+            <img
+              id="closeMenu"
+              src="./assets/svgs/crossMenuIcon.svg"
+              alt=""
+              class="w-6"
+            />
+          </div>
+          <a href="./contact.html" class="w-full flex justify-center">
+            <button
+              class="border border-[#3535FD] rounded-md px-4 py-1 flex items-center gap-4 justify-center"
+            >
+              <h4
+                style="line-height: 1"
+                class="ak text-base xs:text-lg text-start"
+              >
+                Get a <br />
+                Free Estimate
+              </h4>
+              <img
+                src="./assets/svgs/buttonArrow.svg"
+                alt=""
+                class="w-6 xs:w-7"
+              />
+            </button>
+          </a>
+          <div
+            class="absolute top-0 right-8 border-r border-white/40 pt-32 h-full flex flex-col gap-8 items-end text-2xl"
+          >
+            <a
+              href="./home.html"
+              class="pointer-events-auto flex items-center gap-4 group"
+            >
+              Home
+              <span
+                class="w-4 h-4  group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+              ></span>
+            </a>
+            <a
+              href="./whyUs.html"
+              class="pointer-events-auto flex items-center gap-4 group"
+            >
+              Why Choose Us
+              <span
+                class="w-4 h-4 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+              ></span>
+            </a>
+            <!-- SERVICES DROPDOWN -->
+            <div class="relative pointer-events-auto group mont">
+              <div class="flex items-center cursor-pointer">
+                Services
+                <span class="inline-block text-2xl"> ▾ </span>
+
+                <span
+                  class="w-4 h-4 bg-[#3535FD] shrink-0 block translate-x-2"
+                ></span>
+              </div>
+
+              <!-- Dropdown -->
+              <div
+                class="absolute -right-2 top-full bg-[#1e1e8f] flex flex-col gap-3 px-6 py-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 w-fit text-sm z-[99]"
+              >
+                <a
+                  href="./concrete-structural.html"
+                  class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+                >
+                  Concrete & Structural Work
+                </a>
+
+                <a
+                  href="./flatwork-exterior.html"
+                  class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+                >
+                  Flatwork & Exterior Areas
+                </a>
+
+                <a
+                  href="./site-preparation.html"
+                  class="border-[#ffffff] border-b transition whitespace-nowrap"
+                >
+                  Site Preparation
+                </a>
+
+                <a
+                  href="./repairs-improvements.html"
+                  class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+                >
+                  Repairs & Improvements
+                </a>
+              </div>
+            </div>
+
+            <a
+              href="./projects.html"
+              class="pointer-events-auto flex items-center gap-4 group"
+            >
+              Projects
+              <span
+                class="w-4 h-4 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+              ></span>
+            </a>
+            <a
+              href="./contact.html"
+              class="pointer-events-auto flex items-center gap-4 group"
+            >
+              Contact
+              <span
+                class="w-4 h-4 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+              ></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- HEADER -->
+      <header
+        class="header max-sm:w-full flex items-center max-sm:justify-between py-5 px-4 sm:px-20 fixed top-0 left-0 z-[99]"
+      >
+         <a href="./home.html">
+          <img
+          src="./assets/images/logo.png"
+          alt=""
+          class="w-36 xs:w-40 sm:w-72"
+        />
+        </a>
+        <div
+          id="menuOpen"
+          class="flex gap-2 justify-end items-center sm:hidden"
+        >
+          <p class="Mont font-semibold text-sm xs:text-base">Menu</p>
+          <img src="./assets/svgs/hamburger.svg" alt="" class="w-10" />
+        </div>
+      </header>
+      <!-- Header NAVBAR -->
+      <div
+        class="headerNavBar max-sm:hidden flex flex-col items-end fixed top-0 right-10 h-full border-r-2 border-[#FFFFFF]/40 z-[99] text-lg mont text-[#FFF] font-medium gap-5 pt-20 pointer-events-none"
+      >
+        <a
+          href="./home.html"
+          class="pointer-events-auto flex items-center group"
+        >
+          Home
+          <span
+            class="w-3 h-3 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+          ></span>
+        </a>
+        <a
+          href="./whyUs.html"
+          class="pointer-events-auto flex items-center group"
+        >
+          Why Choose Us
+          <span
+            class="w-3 h-3 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+          ></span>
+        </a>
+        <!-- SERVICES DROPDOWN -->
+        <div class="relative pointer-events-auto group mont">
+          <div class="flex items-center cursor-pointer">
+            Services
+            <span class="inline-block text-2xl"> ▾ </span>
+
+            <span
+              class="w-3 h-3 bg-[#3535FD] shrink-0 block translate-x-2"
+            ></span>
+          </div>
+
+          <!-- Dropdown -->
+          <div
+            class="absolute -right-2 top-full bg-[#1e1e8f] flex flex-col gap-3 px-6 py-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 w-fit text-sm z-[99]"
+          >
+            <a
+              href="./concrete-structural.html"
+              class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+            >
+              Concrete & Structural Work
+            </a>
+
+            <a
+              href="./flatwork-exterior.html"
+              class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+            >
+              Flatwork & Exterior Areas
+            </a>
+
+            <a
+              href="./site-preparation.html"
+              class="border-[#ffffff] border-b  whitespace-nowrap"
+            >
+              Site Preparation
+            </a>
+
+            <a
+              href="./repairs-improvements.html"
+              class="hover:border-[#ffffff] border-b border-transparent transition whitespace-nowrap"
+            >
+              Repairs & Improvements
+            </a>
+          </div>
+        </div>
+
+        <a
+          href="./projects.html"
+          class="pointer-events-auto flex items-center group"
+        >
+          Projects
+          <span
+            class="w-3 h-3 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+          ></span>
+        </a>
+        <a
+          href="./contact.html"
+          class="pointer-events-auto flex items-center group"
+        >
+          Contact
+          <span
+            class="w-3 h-3 group-hover:bg-[#3535FD] bg-white shrink-0 block translate-x-2"
+          ></span>
+        </a>
+      </div>
+      <!-- SECTION 1 -->
+      <div
+        id="serviceSec1Trigger"
+        class="relative w-full min-h-screen flex pt-28 sm:pt-44 px-4 sm:px-12 max-sm:flex-col max-sm:gap-24 bg-gradient-to-b from-[#01244A]/50 to-[#000000]/20"
+      >
+        <!-- SECTION 1 TOP RIGHT GRADIENT CAP  -->
+        <div
+          style="background: linear-gradient(180deg, #2925a9 0%, #100f43 100%)"
+          class="serviceSec1Cap w-[30%] h-[90%] absolute top-0 right-60 max-sm:hidden"
+        ></div>
+        <!-- SECTION 1 CONTENT -->
+        <div class="relative w-full sm:w-1/2 flex flex-col sm:gap-10 z-[30]">
+          <h1
+            style="line-height: 1.2"
+            class="serviceSec1Heading max-sm:hidden ak sm:text-[2.9rem] 2xl:text-[3.4rem] sm:whitespace-nowrap"
+          >
+            Site Preparation <br />
+            & Earthwork <br />
+            Services
+          </h1>
+          <h1
+            style="line-height: 1.2"
+            class="serviceSec1Heading sm:hidden ak text-[1.4rem] xs:text-[1.8rem] text-center"
+          >
+            Site Preparation & Earthwork Services
+          </h1>
+          <p
+            class="serviceSec1Para mont sm:text-[1.2rem] 2xl:text-[1.4rem] pl-5 border-l-4 border-[#2925A9] ml-5 max-sm:hidden"
+          >
+            A successful build starts long before the concrete is <br />
+            poured. At <span class="font-semibold">CIMA Concrete,</span> our
+            site preparation services provide the essential groundwork for any
+            construction project. We utilize advanced machinery and precise
+            surveying to ensure your land is cleared, leveled, and stabilized,
+            meeting all engineering specifications.
+          </p>
+          <p
+            class="serviceSec1Para mont text-sm pt-3 border-t-4 border-[#2925A9] sm:hidden text-center"
+          >
+            A successful build starts long before the concrete is poured. At
+            <span class="font-semibold">CIMA Concrete,</span> our site
+            preparation services provide the essential groundwork for any
+            construction project. We utilize advanced machinery and precise
+            surveying to ensure your land is cleared, leveled, and stabilized,
+            meeting all engineering specifications.
+          </p>
+          <a
+            href="./contact.html"
+            class="serviceSec1Btn sm:hidden mx-auto max-sm:mt-4"
+          >
+            <button
+              class="leading-tight border border-[#3535FD] rounded-md px-4 py-1 flex items-center gap-4 justify-center"
+            >
+              <h4 class="ak text-xs text-start">
+                Get a <br />
+                Free Estimate
+              </h4>
+              <img src="./assets/svgs/buttonArrow.svg" alt="" class="w-6" />
+            </button>
+          </a>
+        </div>
+        <div class="z-20 relative w-full sm:w-1/2 flex justify-center sm:pr-24">
+          <div
+            style="
+              background: linear-gradient(180deg, #2925a9 0%, #100f43 100%);
+            "
+            class="w-[45%] h-[90%] absolute -top-12 left-1/2 -translate-x-1/2 sm:hidden"
+          ></div>
+          <img
+            src="./assets/images/service3Sec1RightImage.png"
+            alt=""
+            class="serviceSec1RightImage object-contain transform sm:scale-[1.25] origin-bottom"
+          />
+        </div>
+      </div>
+      <!-- SECTION 2 -->
+      <div
+        id="serviceSec2Trigger"
+        class="w-full pt-28 sm:pt-44 pb-5 sm:pb-24 items-center relative flex px-12 gap-6 sm:gap-10 max-sm:flex-col max-sm:px-4"
+      >
+        <!-- MARQUE -->
+        <div
+          class="absolute top-5 sm:top-0 left-0 w-full overflow-hidden bg-[#2925A9] py-2 sm:py-4"
+        >
+          <div class="flex gap-10 whitespace-nowrap animate-marquee">
+            <h1 class="text-lg sm:text-2xl 2xl:text-3xl mont">
+              FULLY INSURED • FREE ESTIMATES • RESIDENTIAL & COMMERCIAL •
+              QUALITY WORKMANSHIP •
+            </h1>
+
+            <h1 class="text-lg sm:text-2xl 2xl:text-3xl mont">
+              FULLY INSURED • FREE ESTIMATES • RESIDENTIAL & COMMERCIAL •
+              QUALITY WORKMANSHIP •
+            </h1>
+          </div>
+        </div>
+        <div class="w-full sm:w-1/2 flex gap-5 sm:gap-8">
+          <div class="w-1/2 flex flex-col gap-5 sm:gap-8">
+            <div class="w-full flex-1">
+              <img
+                src="./assets/images/service3Sec2Img1.png"
+                alt=""
+                class="serviceSec2LeftImage1 w-full h-full object-cover"
+              />
+            </div>
+            <div class="w-full flex-1">
+              <img
+                src="./assets/images/service3Sec2Img3.png"
+                alt=""
+                class="serviceSec2LeftImage2 w-full h-full object-cover"
+              />
+            </div>
+          </div>
+          <div class="w-1/2">
+            <img
+              src="./assets/images/service3Sec2Img2.png"
+              alt=""
+              class="serviceSec2LeftImage3 w-full h-full"
+            />
+          </div>
+        </div>
+        <div class="w-full sm:w-1/2 flex flex-col gap-2 sm:gap-10">
+          <div
+            class="serviceSec2RightContent flex flex items-start pb-4 border-b-2 border-white/30 max-sm:flex-col max-sm:items-center"
+          >
+            <div class="w-[10%]">
+              <h2
+                class="text-3xl xs:text-4xl sm:text-2xl 2xl:text-3xl mont max-sm:text-center"
+              >
+                01
+              </h2>
+            </div>
+            <div class="w-[90%] flex gap-2 flex-col">
+              <h2
+                class="ak text-lg xs:text-xl sm:text-2xl 2xl:text-3xl max-sm:text-center"
+              >
+                Excavation
+              </h2>
+              <p class="text-lg 2xl:text-xl mont max-sm:hidden">
+                Precision digging for foundations, utility lines, and <br />
+                basements. Our team ensures the exact depth and dimensions
+                required for your project’s structural integrity.
+              </p>
+              <p class="text-sm mont sm:hidden max-sm:text-center">
+                Precision digging for foundations, utility lines, and basements.
+                Our team ensures the exact depth and dimensions required for
+                your project’s structural integrity.
+              </p>
+            </div>
+          </div>
+          <div
+            class="serviceSec2RightContent flex flex items-start pb-4 border-b-2 border-white/30 max-sm:flex-col max-sm:items-center"
+          >
+            <div class="w-[10%]">
+              <h2
+                class="text-3xl xs:text-4xl sm:text-2xl 2xl:text-3xl mont max-sm:text-center"
+              >
+                02
+              </h2>
+            </div>
+            <div class="w-[90%] flex gap-2 flex-col">
+              <h2
+                class="ak text-lg xs:text-xl sm:text-2xl 2xl:text-3xl max-sm:text-center"
+              >
+                Demolition
+              </h2>
+              <p class="text-lg 2xl:text-xl mont max-sm:hidden">
+                Safe and efficient removal of existing structures or old <br />
+                concrete. We handle debris clearing and site cleanup,
+                <br />leaving you with a blank canvas for new construction.
+              </p>
+              <p class="text-sm mont sm:hidden max-sm:text-center">
+                Safe and efficient removal of existing structures or old
+                concrete. We handle debris clearing and site cleanup, leaving
+                you with a blank canvas for new construction.
+              </p>
+            </div>
+          </div>
+          <div
+            class="serviceSec2RightContent flex flex items-start pb-4 border-b-2 border-white/30 max-sm:flex-col max-sm:items-center"
+          >
+            <div class="w-[10%]">
+              <h2
+                class="text-3xl xs:text-4xl sm:text-2xl 2xl:text-3xl mont max-sm:text-center"
+              >
+                03
+              </h2>
+            </div>
+            <div class="w-[90%] flex gap-2 flex-col">
+              <h2
+                class="ak text-lg xs:text-xl sm:text-2xl 2xl:text-3xl max-sm:text-center"
+              >
+                Grading
+              </h2>
+              <p class="text-lg 2xl:text-xl mont max-sm:hidden">
+                Professional land contouring to ensure proper water runoff.
+                <br />
+                We shape the land to prevent drainage issues that could <br />
+                compromise your future foundation.
+              </p>
+              <p class="text-sm mont sm:hidden max-sm:text-center">
+                Professional land contouring to ensure proper water runoff. We
+                shape the land to prevent drainage issues that could compromise
+                your future foundation.
+              </p>
+            </div>
+          </div>
+          <div
+            class="serviceSec2RightContent flex flex items-start pb-4 border-b-2 border-white/30 max-sm:flex-col max-sm:items-center"
+          >
+            <div class="w-[10%]">
+              <h2
+                class="text-3xl xs:text-4xl sm:text-2xl 2xl:text-3xl mont max-sm:text-center"
+              >
+                04
+              </h2>
+            </div>
+            <div class="w-[90%] flex gap-2 flex-col">
+              <h2
+                class="ak text-lg xs:text-xl sm:text-2xl 2xl:text-3xl max-sm:text-center"
+              >
+                Site Leveling
+              </h2>
+              <p class="text-lg 2xl:text-xl mont max-sm:hidden">
+                Advanced leveling techniques to create a perfectly flat base. <br>
+                This crucial step ensures that your slabs and structures are <br>
+                built on a balanced and stable surface.
+              </p>
+              <p class="text-sm mont sm:hidden max-sm:text-center">
+                Advanced leveling techniques to create a perfectly flat base. 
+                This crucial step ensures that your slabs and structures are
+                built on a balanced and stable surface.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+     <!-- BANNER -->
+      <div 
+      id="bannerTrigger"
+      class="w-full px-4 sm:px-32 relative">
+        <div
+          class="w-full flex justify-between relative max-sm:flex-col-reverse py-10"
+        >
+          <div
+            class="absolute inset-0 bg-[#2925A9] clip-custom-3-mobile sm:clip-custom-3 z-0"
+          ></div>
+          <div class="w-full sm:w-[35%] relative">
+            <img
+              src="./assets/images/bannerLeftImage.png"
+              alt=""
+              class="bannerLeftImage relative sm:absolute sm:top-1/2 sm:-translate-y-1/2 sm:left-8 w-[60%] sm:w-[90%] object-cover max-sm:mx-auto translate-y-10"
+            />
+          </div>
+          <div
+            class="relative w-full sm:w-[65%] flex flex-col items-center text-center gap-8 max-sm:pt-16 sm:py-16 sm:pr-16 max-sm:px-4"
+          >
+            <h2 class="bannerRightHeading text-xl xs:text-2xl sm:text-5xl ak">
+              Ready to start <br />
+              your project?
+            </h2>
+            <p class="bannerRightPara mont sm:text-[1.2rem] 2xl:text-[1.4rem] max-sm:hidden">
+              Send us your details today. Whether it’s a new <br />
+              foundation or a driveway repair, our team is ready to <br />
+              provide a fast, honest, and free estimate.
+            </p>
+
+            <p class="bannerRightPara mont text-sm sm:hidden">
+              Send us your details today. Whether it’s a new foundation or a
+              driveway repair, our team is ready to provide a fast, honest, and
+              free estimate.
+            </p>
+           <a href="./contact.html">
+              <button
+              class="bannerBtn px-8 py-3 flex items-center gap-2 ak text-base sm:text-lg text-[#3535FD] bg-white rounded-md"
+            >
+              Contact us
+              <img
+                src="./assets/svgs/buttonArrowBlue.svg"
+                alt=""
+                class="w-7 object-cover"
+              />
+            </button>
+</a>
+          </div>
+        </div>
+      </div>
+    <!-- REVIEWS -->
+      <div
+        id="reviewsTrigger"
+        class="w-full h-fit pt-10 sm:pt-20 px-4 sm:px-24 flex flex-col gap-10 pb-10 sm:pb-28 "
+      >
+        <!-- reviwstop -->
+        <div class="flex flex-col gap-2 max-sm:items-center ">
+          <h1
+            class="reviewsHeading text-2xl xs:text-3xl sm:text-5xl 2xl:text-[3.5rem] ak max-sm:text-center"
+          >
+            What Our Clients Are Saying
+          </h1>
+          <div
+            class="reviewsPara flex items-center justify-between w-fit gap-2"
+          >
+            <img class="w-20 sm:w-28" src="./assets/svgs/reviewStars.svg" alt="" />
+            <p class="mont sm:text-[0.8rem] 2xl:text-[1rem] max-sm:hidden">
+              5.0 rating of 12 reviews
+            </p>
+
+            <p class="mont text-sm sm:hidden">
+              5.0 rating of 12 reviews
+            </p>
+          </div>
+        </div>
+        <!-- reviewsbottom -->
+        <div
+          class="reviewsbottom w-full flex flex-col max-sm:gap-5 sm:flex-row justify-evenly 2xl:justify-center 2xl:gap-10 items-center sm:items-stretch mont"
+        >
+          <!-- review1 -->
+          <div
+            class="reviewCard review1 bg-[#FFF] w-full sm:w-[30%] 2xl:w-[29%] rounded-2xl flex flex-col items-center justify-between px-5 py-6 gap-2 sm:gap-3 2xl:gap-4 border border-[#56545B]"
+          >
+            <div class="w-full h-fit flex flex-col items-start gap-4">
+              <img class="w-28" src="./assets/svgs/reviewStars.svg" alt="" />
+              <img class="w-7" src="./assets/svgs/googleReview.svg" alt="" />
+            </div>
+            <p
+              class="w-full h-fit text-sm sm:text-base 2xl:text-base 3xl:text-2xl text-[#020101]"
+            >
+              The best service I’ve received in a long time! The team was
+              incredibly responsive, and their expertise was evident in the
+              final product. There was a small miscommunication initially, but
+              they quickly resolved it. I would definitely work with them again.
+            </p>
+            <div
+              class="w-full h-fit flex flex-col justify-between items-start gap-2"
+            >
+              <h1
+                class="font-semibold text-lg sm:text-xl 2xl:text-base 3xl:text-2xl text-[#020101]"
+              >
+                Isabella Turner
+              </h1>
+              <p
+                class="text-[#3535FD] text-sm sm:text-base 2xl:text-base 3xl:text-2xl"
+              >
+                Project Manager
+              </p>
+              <img
+                class="w-8 sm:w-12 h-8 sm:h-12 rounded-full"
+                src="./assets/svgs/user.svg"
+                alt=""
+              />
+            </div>
+          </div>
+          <!-- review2 -->
+          <div
+            style="background-image: url(assets/images/reviewperson.png)"
+            class="reviewCard review2 relative w-full sm:w-[30%] 2xl:w-[27%] max-sm:h-[380px] bg-[#F9FAFB] rounded-2xl flex flex-col items-center justify-end px-5 py-6 gap-2 sm:gap-3 bg-img bg-cover bg-center flex-shrink-0 2xl:gap-5 border border-[#56545B] bg-gradient-to-t from-red-800 to-transparent"
+          >
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/30 rounded-2xl to-transparent"
+            ></div>
+            <div class="flex w-full justify-between">
+              <div
+                class="w-full h-fit flex flex-col justify-between items-start gap-4 z-10"
+              >
+                <img class="w-28" src="./assets/svgs/reviewStars.svg" alt="" />
+
+                <div class="flex gap-3 items-center justify-between">
+                  <img
+                    class="w-8 sm:w-12 h-8 sm:h-12 rounded-full"
+                    src="./assets/svgs/user.svg"
+                    alt=""
+                  />
+                  <div class="flex flex-col gap-1">
+                    <h1
+                      class="text-[#FFFFFF] font-semibold text-lg sm:text-xl 2xl:text-base 3xl:text-2xl"
+                    >
+                      Henry Foster
+                    </h1>
+                    <p
+                      class="text-[#FFFFFF] text-sm sm:text-base 2xl:text-base 3xl:text-2xl"
+                    >
+                      Project Manager
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <img class="w-8 mt-2" src="./assets/svgs/googleReview.svg" alt="" />
+            </div>
+          </div>
+          <!-- review3 -->
+          <div
+            class="reviewCard review3 bg-white w-full sm:w-[30%] 2xl:w-[29%] rounded-2xl flex flex-col items-center justify-between px-5 py-6 gap-2 sm:gap-3 2xl:gap-4 border border-[#56545B]"
+          >
+            <div class="w-full h-fit flex flex-col items-start gap-4">
+              <img class="w-28" src="./assets/svgs/reviewStars.svg" alt="" />
+              <img class="w-7" src="./assets/svgs/googleReview.svg" alt="" />
+            </div>
+            <p
+              class="w-full h-fit text-sm sm:text-base 2xl:text-base 3xl:text-2xl text-[#020101]"
+            >
+              The marketing campaign they created for us was outstanding, and we
+              saw significant engagement. However, I wish they had provided more
+              frequent updates during the process. Overall, great work! Highly
+              recommended!
+            </p>
+            <div
+              class="w-full h-fit flex flex-col justify-between items-start gap-2"
+            >
+              <h1
+                class="font-semibold text-lg sm:text-xl 2xl:text-base 3xl:text-2xl text-[#020101]"
+              >
+                Nathan Scott
+              </h1>
+              <p
+                class="text-[#3535FD] text-sm sm:text-base 2xl:text-base 3xl:text-2xl"
+              >
+                CEO, Scott Enterprises
+              </p>
+              <img
+                class="w-8 sm:w-12 h-8 sm:h-12 rounded-full"
+                src="./assets/svgs/user.svg"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+        <!-- FOOTER -->
+      <div 
+      id="footerTrigger"
+      class="w-full">
+        <div
+          class="w-full bg-[#2925A9] pt-10 sm:pt-20 pb-5 sm:pb-10 px-4 sm:px-32 flex flex-col gap-5 sm:gap-20"
+        >
+          <div
+            class="flex items-start justify-between max-sm:flex-col max-sm:gap-3"
+          >
+            <div
+              class="w-full sm:w-[30%] flex flex-col items-center gap-4 sm:gap-8"
+            >
+              <img
+                src="./assets/images/logo.png"
+                alt=""
+                class="footerLogo max-sm:w-[80%]"
+              />
+              <p
+                class="footerPara mont sm:text-[1rem] 2xl:text-[1.2rem] max-sm:hidden text-center"
+              >
+                Professional concrete solutions for <br />
+                residential and commercial projects. <br />
+                Quality workmanship you can build on.
+              </p>
+              <p class="footerPara mont text-sm sm:hidden text-center">
+                Professional concrete solutions for residential and commercial
+                projects. Quality workmanship you can build on.
+              </p>
+            </div>
+            <div class="w-full sm:w-[30%] flex flex-col items-center">
+              <div
+                class="flex flex-col gap-2 text-base 2xl:text-lg mont max-sm:hidden"
+              >
+                <h2  class="footerMiddle font-extrabold">Quick Links</h2>
+                <a  class="footerMiddle" href="./home.html">Home</a>
+                <a  class="footerMiddle" href="./whyUs.html">Why Choose Us</a>
+                <a  class="footerMiddle" href="./concrete.html">Services</a>
+                <a  class="footerMiddle" href="./project.html">Projects</a>
+                <a  class="footerMiddle" href="./contact.html">Contact</a>
+              </div>
+            </div>
+            <div
+              class="w-full sm:w-[30%] flex flex-col text-base 2xl:text-lg mont gap-2 max-sm:items-center max-sm:text-center"
+            >
+              <div class="footerRight flex items-center gap-2 max-sm:flex-col">
+                <img src="./assets/svgs/footerPhone.svg" alt="" class="w-5" />
+                <p>(512)247-0900</p>
+              </div>
+              <div class="footerRight flex items-center gap-2 max-sm:flex-col">
+                <img src="./assets/svgs/footerEmail.svg" alt="" class="w-5" />
+                <p>info@yourdomain.com</p>
+              </div>
+              <div class="footerRight flex items-center gap-2 max-sm:flex-col">
+                <img
+                  src="./assets/svgs/footerLocation.svg"
+                  alt=""
+                  class="w-5"
+                />
+                <p>159 Kathys Dr, Lockhart, TX 78644</p>
+              </div>
+              <div class="footerRight flex items-center gap-2 max-sm:flex-col">
+                <img src="./assets/svgs/footerClock.svg" alt="" class="w-5" />
+                <p>Mon – Sat: 7:00 AM – 5:00 PM</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex items-center justify-between text-xs mont max-sm:flex-col max-sm:text-center max-sm:gap-4 max-sm:mt-5"
+          >
+            <p>Privacy Policy | Your Privacy Choices</p>
+            <p>
+              © 2025 CIMA CONCRETE. All Rights Reserved. Web Design By
+              <a href="https://brandedstrong.com/">Branded Strong</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./sharedAnimation.js"></script>
+    <script src="./serviceAnimation.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
